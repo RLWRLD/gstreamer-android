@@ -1498,7 +1498,7 @@ under the License.
 ## GStreamer Core | LGPL
 Source code and build instructions:
 https://github.com/RLWRLD/gstreamer-android/releases
-Release 1.28.8-1, sources.tar.xz
+Release 1.28.8-2, sources.tar.xz
 
 GStreamer 1.28.8, including coreelements and the base
 library. LGPL-2.0-or-later and LGPL-2.1-or-later,
@@ -2708,11 +2708,11 @@ POSSIBILITY OF SUCH DAMAGE.
 
 from: @(#)asm.h    5.5 (Berkeley) 5/7/91
 
-## OpenSSL 3.5.0 | Apache 2.0
+## OpenSSL 3.5.10 | Apache 2.0
 Apache License 2.0. See the Apache
 License text in these notices.
 
-Copyright (c) 1998-2025 The OpenSSL Project Authors
+Copyright (c) 1998-2026 The OpenSSL Project Authors
 
 Copyright (c) 1995-1998 Eric A. Young, Tim J. Hudson
 

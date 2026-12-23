@@ -2,7 +2,9 @@
 
 This project selects and links plugins from the [GStreamer Android SDK](https://gstreamer.freedesktop.org/data/pkg/android/1.28.8/). GStreamer and its dependencies are upstream projects. See [third-party notices](THIRD_PARTY_NOTICES.txt) for authors and licenses.
 
-Run `bash build.sh` on Linux with Android NDK 27.2.12479018 under `$ANDROID_HOME/ndk` (default SDK directory `~/Android/Sdk`), GNU tar, xz, curl, pkg-config and GNU coreutils. Downloads are cached under `~/Android/downloads` or `$DOWNLOADS` and checked against pinned SHA-256 digests.
+Run `bash build.sh` on Linux with Android NDK 27.2.12479018 under `$ANDROID_HOME/ndk` (default SDK directory `~/Android/Sdk`), GNU tar, xz, curl, Perl, GNU Make, pkg-config and GNU coreutils. Downloads are cached under `~/Android/downloads` or `$DOWNLOADS` and checked against pinned SHA-256 digests.
+
+The SDK ships with OpenSSL 3.5.0. This build compiles [OpenSSL 3.5.10](https://github.com/openssl/openssl/releases/tag/openssl-3.5.10) for Android API 33 and installs its static libraries in the extracted SDK before linking. The source archive includes the matching upstream tarball and updates the version and checksum in the Cerbero recipe.
 
 The five files under `build/release/` belong to one release. Verify them together with `(cd build/release && sha256sum -c SHA256SUMS)`. Use a new release tag for any change to these files.
 
